@@ -4,7 +4,7 @@
     <title>RPG Maker Plugins</title>
     <link>https://rpg-maker-plugins.itch.io/</link>
     <description>Plugins, tools and asset packs for RPG Maker MZ.</description>
-    <lastBuildDate>Sat, 28 Nov 2026 10:33:20 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 10:33:40 GMT</lastBuildDate>
     <item>
       <g:id>5413182</g:id>
       <title>"For The Booty" - Pirate RTS MZ [Game + Source Files]</title>
@@ -724,6 +724,21 @@
       <g:brand>RPG Maker Plugins</g:brand>
       <g:product_type>tool</g:product_type>
       <g:image_link>https://img.itch.zone/aW1nLzI4ODI4NDYwLnBuZw==/315x250%23c/gwHeWR.png</g:image_link>
+    </item>
+    <item>
+      <g:id>5473790</g:id>
+      <title>Deck Ready Kit — Steam Deck Polish &amp; Verified Checker for RPG Maker MZ/MV</title>
+      <g:title>Deck Ready Kit — Steam Deck Polish &amp; Verified Checker for RPG Maker MZ/MV</g:title>
+      <link>https://rpg-maker-plugins.itch.io/deck-ready-kit</link>
+      <g:link>https://rpg-maker-plugins.itch.io/deck-ready-kit</g:link>
+      <description>Make your RPG Maker game feel native on Steam Deck &amp; Linux: fit, controls, safe saves + a live Deck Verified checker.</description>
+      <g:description>Make your RPG Maker game feel native on Steam Deck &amp; Linux: fit, controls, safe saves + a live Deck Verified checker.</g:description>
+      <g:price>5.99 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>tool</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzMzMDAyNzYzLnBuZw==/315x250%23c/TK01Ry.png</g:image_link>
     </item>
     <item>
       <g:id>5001118</g:id>
@@ -1746,6 +1761,36 @@
       <g:image_link>https://img.itch.zone/aW1nLzMwODU1NzMyLnBuZw==/315x250%23c/8zrakP.png</g:image_link>
     </item>
     <item>
+      <g:id>5473747</g:id>
+      <title>MZ Linux Deployer — Native Linux, Steam Deck &amp; Web Builds for RPG Maker MZ/MV</title>
+      <g:title>MZ Linux Deployer — Native Linux, Steam Deck &amp; Web Builds for RPG Maker MZ/MV</g:title>
+      <link>https://rpg-maker-plugins.itch.io/mz-linux-deployer</link>
+      <g:link>https://rpg-maker-plugins.itch.io/mz-linux-deployer</g:link>
+      <description>One click: a native Linux/SteamOS build or an itch.io HTML5 zip of your RPG Maker game, with every file-name bug fixed.</description>
+      <g:description>One click: a native Linux/SteamOS build or an itch.io HTML5 zip of your RPG Maker game, with every file-name bug fixed.</g:description>
+      <g:price>7.99 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>tool</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzMzMDAyNjQxLnBuZw==/315x250%23c/%2F7FTwm.png</g:image_link>
+    </item>
+    <item>
+      <g:id>5473835</g:id>
+      <title>MZ on Linux Kit — Run RPG Maker MZ on Linux &amp; Steam Deck (+ Native Playtests)</title>
+      <g:title>MZ on Linux Kit — Run RPG Maker MZ on Linux &amp; Steam Deck (+ Native Playtests)</g:title>
+      <link>https://rpg-maker-plugins.itch.io/mz-on-linux-kit</link>
+      <g:link>https://rpg-maker-plugins.itch.io/mz-on-linux-kit</g:link>
+      <description>A setup wizard, native-speed playtests, one-click backups and the illustrated "MZ on Linux in 5 Minutes" guide. Free / pay what you want.</description>
+      <g:description>A setup wizard, native-speed playtests, one-click backups and the illustrated "MZ on Linux in 5 Minutes" guide. Free / pay what you want.</g:description>
+      <g:price>0.00 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>tool</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzMzMDAzMDE4LnBuZw==/315x250%23c/u%2FkSh2.png</g:image_link>
+    </item>
+    <item>
       <g:id>5276751</g:id>
       <title>MZ-2-MV Migrator | MZ Plugin Converter</title>
       <g:title>MZ-2-MV Migrator | MZ Plugin Converter</g:title>
@@ -1759,6 +1804,21 @@
       <g:brand>RPG Maker Plugins</g:brand>
       <g:product_type>tool</g:product_type>
       <g:image_link>https://img.itch.zone/aW1nLzMxNjYwMzY3LnBuZw==/315x250%23c/IItMyr.png</g:image_link>
+    </item>
+    <item>
+      <g:id>5473864</g:id>
+      <title>mzkit — The RPG Maker MZ/MV Command-Line Toolkit (Linux · macOS · Windows)</title>
+      <g:title>mzkit — The RPG Maker MZ/MV Command-Line Toolkit (Linux · macOS · Windows)</g:title>
+      <link>https://rpg-maker-plugins.itch.io/mzkit-the-rpg-maker-mzmv-command-line-toolkit-linux-macos-windows</link>
+      <g:link>https://rpg-maker-plugins.itch.io/mzkit-the-rpg-maker-mzmv-command-line-toolkit-linux-macos-windows</g:link>
+      <description>Doctor, fix-case, Linux &amp; web builds, CI and itch.io publishing for RPG Maker — one file, zero dependencies. Free / pay what you want.</description>
+      <g:description>Doctor, fix-case, Linux &amp; web builds, CI and itch.io publishing for RPG Maker — one file, zero dependencies. Free / pay what you want.</g:description>
+      <g:price>0.00 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>tool</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzMzMDAzMjM3LnBuZw==/315x250%23c/jPIpGk.png</g:image_link>
     </item>
     <item>
       <g:id>5001080</g:id>
