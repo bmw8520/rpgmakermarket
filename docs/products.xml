@@ -4,7 +4,7 @@
     <title>RPG Maker Plugins</title>
     <link>https://rpg-maker-plugins.itch.io/</link>
     <description>Plugins, tools and asset packs for RPG Maker MZ.</description>
-    <lastBuildDate>Fri, 04 Dec 2026 03:16:26 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 10:51:16 GMT</lastBuildDate>
     <item>
       <g:id>5413182</g:id>
       <title>"For The Booty" - Pirate RTS MZ [Game + Source Files]</title>
@@ -79,6 +79,21 @@
       <g:brand>RPG Maker Plugins</g:brand>
       <g:product_type>game</g:product_type>
       <g:image_link>https://img.itch.zone/aW1nLzMyMzU1NDM1LnBuZw==/315x250%23c/Xz%2F23X.png</g:image_link>
+    </item>
+    <item>
+      <g:id>5514678</g:id>
+      <title>[Unofficial] Godot Asset Forge - Maps &amp; Level Builds</title>
+      <g:title>[Unofficial] Godot Asset Forge - Maps &amp; Level Builds</g:title>
+      <link>https://rpg-maker-plugins.itch.io/godot-asset-forge</link>
+      <g:link>https://rpg-maker-plugins.itch.io/godot-asset-forge</g:link>
+      <description>The engine behind my Godot packs: short text specs in; Godot-ready LOW &amp; HIGH models, whole maps/playtest reports out.</description>
+      <g:description>The engine behind my Godot packs: short text specs in; Godot-ready LOW &amp; HIGH models, whole maps/playtest reports out.</g:description>
+      <g:price>299.99 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>tool</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzMzMjczMjY4LnBuZw==/315x250%23c/%2BLJKuh.png</g:image_link>
     </item>
     <item>
       <g:id>5255472</g:id>
@@ -1144,6 +1159,21 @@
       <g:brand>RPG Maker Plugins</g:brand>
       <g:product_type>tool</g:product_type>
       <g:image_link>https://img.itch.zone/aW1nLzI4NzQzMTA0LnBuZw==/315x250%23c/%2FaqEJt.png</g:image_link>
+    </item>
+    <item>
+      <g:id>5514304</g:id>
+      <title>Ghost Town Western Pack - Godot Assets</title>
+      <g:title>Ghost Town Western Pack - Godot Assets</g:title>
+      <link>https://rpg-maker-plugins.itch.io/ghost-town-western-pack</link>
+      <g:link>https://rpg-maker-plugins.itch.io/ghost-town-western-pack</g:link>
+      <description>A dead frontier town after dark - saloon, sheriff's office and undertaker's, clean, worn and broken.</description>
+      <g:description>A dead frontier town after dark - saloon, sheriff's office and undertaker's, clean, worn and broken.</g:description>
+      <g:price>7.99 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>assets</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzMzMjY4MDc2LnBuZw==/315x250%23c/gH6RA2.png</g:image_link>
     </item>
     <item>
       <g:id>5001186</g:id>
@@ -2854,6 +2884,66 @@
       <g:brand>RPG Maker Plugins</g:brand>
       <g:product_type>tool</g:product_type>
       <g:image_link>https://img.itch.zone/aW1nLzI4OTM1NDEyLnBuZw==/315x250%23c/Tj7YPy.png</g:image_link>
+    </item>
+    <item>
+      <g:id>5520754</g:id>
+      <title>⛵Viking Capital Pack: Saga King's Harbour | Godot Assets</title>
+      <g:title>⛵Viking Capital Pack: Saga King's Harbour | Godot Assets</g:title>
+      <link>https://rpg-maker-plugins.itch.io/viking-capital-pack</link>
+      <g:link>https://rpg-maker-plugins.itch.io/viking-capital-pack</g:link>
+      <description>A 9th-century Norse harbour capital - great hall, longship, jetties, houses and trade goods, with a walkable town map.</description>
+      <g:description>A 9th-century Norse harbour capital - great hall, longship, jetties, houses and trade goods, with a walkable town map.</g:description>
+      <g:price>7.99 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>assets</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzMzMzExODU0LnBuZw==/315x250%23c/KYElp4.png</g:image_link>
+    </item>
+    <item>
+      <g:id>5516856</g:id>
+      <title>🏛️Rome Riverside Pack - Godot Assets</title>
+      <g:title>🏛️Rome Riverside Pack - Godot Assets</g:title>
+      <link>https://rpg-maker-plugins.itch.io/rome-riverside-pack</link>
+      <g:link>https://rpg-maker-plugins.itch.io/rome-riverside-pack</g:link>
+      <description>Temples, market quay, river gate and townhouse kit for a sunlit Roman riverside - whole district as a walkable level.</description>
+      <g:description>Temples, market quay, river gate and townhouse kit for a sunlit Roman riverside - whole district as a walkable level.</g:description>
+      <g:price>7.99 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>assets</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzMzMjg0ODU1LnBuZw==/315x250%23c/QM2TXe.png</g:image_link>
+    </item>
+    <item>
+      <g:id>5523040</g:id>
+      <title>🏟 Roman Amphitheatre Pack - Arena of Nimes | Godot Assets</title>
+      <g:title>🏟 Roman Amphitheatre Pack - Arena of Nimes | Godot Assets</g:title>
+      <link>https://rpg-maker-plugins.itch.io/roman-amphitheatre-pack-arena-of-nimes</link>
+      <g:link>https://rpg-maker-plugins.itch.io/roman-amphitheatre-pack-arena-of-nimes</g:link>
+      <description>Seating tiers, beast lifts &amp; gladiator gear for a Roman arena + the whole Nimes amphitheatre - walkable real-scale map.</description>
+      <g:description>Seating tiers, beast lifts &amp; gladiator gear for a Roman arena + the whole Nimes amphitheatre - walkable real-scale map.</g:description>
+      <g:price>7.99 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>assets</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzMzMzI3MjE4LnBuZw==/315x250%23c/SE%2B7qZ.png</g:image_link>
+    </item>
+    <item>
+      <g:id>5521914</g:id>
+      <title>🏰Carpathian Castle &amp; Village Pack (Dracula's Castle) - Godot Assets</title>
+      <g:title>🏰Carpathian Castle &amp; Village Pack (Dracula's Castle) - Godot Assets</g:title>
+      <link>https://rpg-maker-plugins.itch.io/carpathian-castle-village-pack</link>
+      <g:link>https://rpg-maker-plugins.itch.io/carpathian-castle-village-pack</g:link>
+      <description>A whitewashed castle on its crag, its royal rooms and torture chamber, and the timber village at its feet.</description>
+      <g:description>A whitewashed castle on its crag, its royal rooms and torture chamber, and the timber village at its feet.</g:description>
+      <g:price>7.99 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>assets</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzMzMzE5MTc3LnBuZw==/315x250%23c/bCzaC9.png</g:image_link>
     </item>
   </channel>
 </rss>
