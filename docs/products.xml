@@ -4,7 +4,7 @@
     <title>RPG Maker Plugins</title>
     <link>https://rpg-maker-plugins.itch.io/</link>
     <description>Plugins, tools and asset packs for RPG Maker MZ.</description>
-    <lastBuildDate>Sat, 05 Dec 2026 10:51:16 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 10:29:42 GMT</lastBuildDate>
     <item>
       <g:id>5413182</g:id>
       <title>"For The Booty" - Pirate RTS MZ [Game + Source Files]</title>
@@ -93,7 +93,7 @@
       <g:condition>new</g:condition>
       <g:brand>RPG Maker Plugins</g:brand>
       <g:product_type>tool</g:product_type>
-      <g:image_link>https://img.itch.zone/aW1nLzMzMjczMjY4LnBuZw==/315x250%23c/%2BLJKuh.png</g:image_link>
+      <g:image_link>https://img.itch.zone/aW1nLzMzMzcyNzI5LnBuZw==/315x250%23c/wTPmtQ.png</g:image_link>
     </item>
     <item>
       <g:id>5255472</g:id>
@@ -1173,7 +1173,7 @@
       <g:condition>new</g:condition>
       <g:brand>RPG Maker Plugins</g:brand>
       <g:product_type>assets</g:product_type>
-      <g:image_link>https://img.itch.zone/aW1nLzMzMjY4MDc2LnBuZw==/315x250%23c/gH6RA2.png</g:image_link>
+      <g:image_link>https://img.itch.zone/aW1nLzMzMzcyNzU3LnBuZw==/315x250%23c/ZbAHmQ.png</g:image_link>
     </item>
     <item>
       <g:id>5001186</g:id>
@@ -1624,6 +1624,21 @@
       <g:brand>RPG Maker Plugins</g:brand>
       <g:product_type>tool</g:product_type>
       <g:image_link>https://img.itch.zone/aW1nLzMwMDMzMDA1LnBuZw==/315x250%23c/2VsFKj.png</g:image_link>
+    </item>
+    <item>
+      <g:id>5525184</g:id>
+      <title>Low &amp; High Poly Abandoned Asylum - Haunted Mental Hospital Pack | Godot Assets</title>
+      <g:title>Low &amp; High Poly Abandoned Asylum - Haunted Mental Hospital Pack | Godot Assets</g:title>
+      <link>https://rpg-maker-plugins.itch.io/abandoned-asylum-haunted-mental-hospital-pack</link>
+      <g:link>https://rpg-maker-plugins.itch.io/abandoned-asylum-haunted-mental-hospital-pack</g:link>
+      <description>A decaying early-1900s asylum for horror games - ward, cell, treatment, morgue and more, 130+ props &amp; more</description>
+      <g:description>A decaying early-1900s asylum for horror games - ward, cell, treatment, morgue and more, 130+ props &amp; more</g:description>
+      <g:price>7.99 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>assets</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzMzMzcxOTQxLnBuZw==/315x250%23c/ScDnTz.png</g:image_link>
     </item>
     <item>
       <g:id>4827138</g:id>
@@ -2898,7 +2913,7 @@
       <g:condition>new</g:condition>
       <g:brand>RPG Maker Plugins</g:brand>
       <g:product_type>assets</g:product_type>
-      <g:image_link>https://img.itch.zone/aW1nLzMzMzExODU0LnBuZw==/315x250%23c/KYElp4.png</g:image_link>
+      <g:image_link>https://img.itch.zone/aW1nLzMzMzcyNzg3LnBuZw==/315x250%23c/AF%2Fz6c.png</g:image_link>
     </item>
     <item>
       <g:id>5516856</g:id>
@@ -2913,7 +2928,7 @@
       <g:condition>new</g:condition>
       <g:brand>RPG Maker Plugins</g:brand>
       <g:product_type>assets</g:product_type>
-      <g:image_link>https://img.itch.zone/aW1nLzMzMjg0ODU1LnBuZw==/315x250%23c/QM2TXe.png</g:image_link>
+      <g:image_link>https://img.itch.zone/aW1nLzMzMzcyODEyLnBuZw==/315x250%23c/01grma.png</g:image_link>
     </item>
     <item>
       <g:id>5523040</g:id>
@@ -2928,7 +2943,7 @@
       <g:condition>new</g:condition>
       <g:brand>RPG Maker Plugins</g:brand>
       <g:product_type>assets</g:product_type>
-      <g:image_link>https://img.itch.zone/aW1nLzMzMzI3MjE4LnBuZw==/315x250%23c/SE%2B7qZ.png</g:image_link>
+      <g:image_link>https://img.itch.zone/aW1nLzMzMzcyMTUzLnBuZw==/315x250%23c/jq8K7Z.png</g:image_link>
     </item>
     <item>
       <g:id>5521914</g:id>
@@ -2943,7 +2958,7 @@
       <g:condition>new</g:condition>
       <g:brand>RPG Maker Plugins</g:brand>
       <g:product_type>assets</g:product_type>
-      <g:image_link>https://img.itch.zone/aW1nLzMzMzE5MTc3LnBuZw==/315x250%23c/bCzaC9.png</g:image_link>
+      <g:image_link>https://img.itch.zone/aW1nLzMzMzcyODM0LnBuZw==/315x250%23c/IAZB5e.png</g:image_link>
     </item>
   </channel>
 </rss>
