@@ -4,7 +4,7 @@
     <title>RPG Maker Plugins</title>
     <link>https://rpg-maker-plugins.itch.io/</link>
     <description>Plugins, tools and asset packs for RPG Maker MZ.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 13:22:09 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:58:49 GMT</lastBuildDate>
     <item>
       <g:id>5413182</g:id>
       <title>"For The Booty" - Pirate RTS MZ [Game + Source Files]</title>
@@ -1341,6 +1341,36 @@
       <g:image_link>https://img.itch.zone/aW1nLzI5MTkwNjQ3LnBuZw==/315x250%23c/41%2B9IB.png</g:image_link>
     </item>
     <item>
+      <g:id>5557704</g:id>
+      <title>Hearth &amp; Home - Cozy Interior MegaKit | Godot Assets</title>
+      <g:title>Hearth &amp; Home - Cozy Interior MegaKit | Godot Assets</g:title>
+      <link>https://rpg-maker-plugins.itch.io/hearth-home-cozy-interior-megakit</link>
+      <g:link>https://rpg-maker-plugins.itch.io/hearth-home-cozy-interior-megakit</g:link>
+      <description>Snap-together walls &amp; floors | 100+ low-poly furniture | appliances &amp; decor pieces that move</description>
+      <g:description>Snap-together walls &amp; floors | 100+ low-poly furniture | appliances &amp; decor pieces that move</g:description>
+      <g:price>7.99 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>assets</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzMzNTUwMDk4LnBuZw==/315x250%23c/%2BTuz3T.png</g:image_link>
+    </item>
+    <item>
+      <g:id>5557789</g:id>
+      <title>Hearthvale - Town &amp; Village Tileset (32 px, Godot 4.5+)</title>
+      <g:title>Hearthvale - Town &amp; Village Tileset (32 px, Godot 4.5+)</g:title>
+      <link>https://rpg-maker-plugins.itch.io/hearthvale</link>
+      <g:link>https://rpg-maker-plugins.itch.io/hearthvale</g:link>
+      <description>A complete top-down village : autotile terrain, buildings, interiors, props and animated villagers, ready for Godot.</description>
+      <g:description>A complete top-down village : autotile terrain, buildings, interiors, props and animated villagers, ready for Godot.</g:description>
+      <g:price>2.99 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>assets</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzMzNTUwNDU3LnBuZw==/315x250%23c/MJ%2FPmZ.png</g:image_link>
+    </item>
+    <item>
       <g:id>5491804</g:id>
       <title>Help RPG Maker Plugins Reach [1,000] Followers (Free Hero Card Inside)</title>
       <g:title>Help RPG Maker Plugins Reach [1,000] Followers (Free Hero Card Inside)</g:title>
@@ -1594,6 +1624,21 @@
       <g:brand>RPG Maker Plugins</g:brand>
       <g:product_type>tool</g:product_type>
       <g:image_link>https://img.itch.zone/aW1nLzMxNDE3NDU1LnBuZw==/315x250%23c/Jh5e3G.png</g:image_link>
+    </item>
+    <item>
+      <g:id>5556250</g:id>
+      <title>Kris Kringle's Winter Wonderland - Christmas Workshop &amp; Toy Factory Pack</title>
+      <g:title>Kris Kringle's Winter Wonderland - Christmas Workshop &amp; Toy Factory Pack</g:title>
+      <link>https://rpg-maker-plugins.itch.io/winter-wonderland-christmas-workshop-pack</link>
+      <g:link>https://rpg-maker-plugins.itch.io/winter-wonderland-christmas-workshop-pack</g:link>
+      <description>A snowy toymaker's village for Godot - workshop &amp; toy-factory kit, 45 festive props, finished rooms &amp; winter village.</description>
+      <g:description>A snowy toymaker's village for Godot - workshop &amp; toy-factory kit, 45 festive props, finished rooms &amp; winter village.</g:description>
+      <g:price>7.99 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>assets</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzMzNTQwNzg4LnBuZw==/315x250%23c/Us7%2F2n.png</g:image_link>
     </item>
     <item>
       <g:id>5001150</g:id>
@@ -1999,6 +2044,21 @@
       <g:brand>RPG Maker Plugins</g:brand>
       <g:product_type>tool</g:product_type>
       <g:image_link>https://img.itch.zone/aW1nLzI4ODg2MDQwLnBuZw==/315x250%23c/YHc5hV.png</g:image_link>
+    </item>
+    <item>
+      <g:id>5558095</g:id>
+      <title>Painted Meadows - Stylized Anime Nature &amp; Biome Pack</title>
+      <g:title>Painted Meadows - Stylized Anime Nature &amp; Biome Pack</g:title>
+      <link>https://rpg-maker-plugins.itch.io/painted-meadows-stylized-nature-biome-pack</link>
+      <g:link>https://rpg-maker-plugins.itch.io/painted-meadows-stylized-nature-biome-pack</g:link>
+      <description>Soft, hand-painted look in the spirit of classic Japanese animated films (for example Studio Ghibli)</description>
+      <g:description>Soft, hand-painted look in the spirit of classic Japanese animated films (for example Studio Ghibli)</g:description>
+      <g:price>3.99 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>assets</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzMzNTUyMjIzLnBuZw==/315x250%23c/5sr7qW.png</g:image_link>
     </item>
     <item>
       <g:id>4842863</g:id>
