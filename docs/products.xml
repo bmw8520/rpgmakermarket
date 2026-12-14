@@ -4,7 +4,7 @@
     <title>RPG Maker Plugins</title>
     <link>https://rpg-maker-plugins.itch.io/</link>
     <description>Plugins, tools and asset packs for RPG Maker MZ.</description>
-    <lastBuildDate>Sun, 13 Dec 2026 16:06:35 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 17:34:43 GMT</lastBuildDate>
     <item>
       <g:id>5413182</g:id>
       <title>"For The Booty" - Pirate RTS MZ [Game + Source Files]</title>
@@ -88,7 +88,7 @@
       <g:link>https://rpg-maker-plugins.itch.io/godot-asset-forge</g:link>
       <description>The engine behind my Godot packs: short text specs in; Godot-ready LOW &amp; HIGH models, whole maps/playtest reports out.</description>
       <g:description>The engine behind my Godot packs: short text specs in; Godot-ready LOW &amp; HIGH models, whole maps/playtest reports out.</g:description>
-      <g:price>24.99 USD</g:price>
+      <g:price>14.99 USD</g:price>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>RPG Maker Plugins</g:brand>
@@ -1581,6 +1581,21 @@
       <g:image_link>https://img.itch.zone/aW1nLzI4OTQxODE3LnBuZw==/315x250%23c/KaxYo5.png</g:image_link>
     </item>
     <item>
+      <g:id>5607227</g:id>
+      <title>JRPG Battle System for Construct 3 — Turn-Based &amp; ATB Addon</title>
+      <g:title>JRPG Battle System for Construct 3 — Turn-Based &amp; ATB Addon</g:title>
+      <link>https://rpg-maker-plugins.itch.io/jrpg-battle-system-construct3</link>
+      <g:link>https://rpg-maker-plugins.itch.io/jrpg-battle-system-construct3</g:link>
+      <description>A full JRPG battle engine as an addon: turns or ATB, skills, items, statuses.</description>
+      <g:description>A full JRPG battle engine as an addon: turns or ATB, skills, items, statuses.</g:description>
+      <g:price>8.99 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>tool</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzMzODY2NTg2LnBuZw==/315x250%23c/KW3PIl.png</g:image_link>
+    </item>
+    <item>
       <g:id>5098300</g:id>
       <title>JUBILEE — Retro Dystopian Cheer BGM Generator</title>
       <g:title>JUBILEE — Retro Dystopian Cheer BGM Generator</g:title>
@@ -2346,6 +2361,21 @@
       <g:image_link>https://img.itch.zone/aW1nLzMxNTU3MzM4LnBuZw==/315x250%23c/dCfdro.png</g:image_link>
     </item>
     <item>
+      <g:id>5607364</g:id>
+      <title>RPG Battle System for GDevelop — Turn-Based &amp; ATB Extension + Template</title>
+      <g:title>RPG Battle System for GDevelop — Turn-Based &amp; ATB Extension + Template</g:title>
+      <link>https://rpg-maker-plugins.itch.io/rpg-battle-system-gdevelop</link>
+      <g:link>https://rpg-maker-plugins.itch.io/rpg-battle-system-gdevelop</g:link>
+      <description>Turn-based or ATB RPG battles for GDevelop: skills, items, statuses, AI.</description>
+      <g:description>Turn-based or ATB RPG battles for GDevelop: skills, items, statuses, AI.</g:description>
+      <g:price>6.99 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>tool</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzMzODY3MTA1LnBuZw==/315x250%23c/ghnHL4.png</g:image_link>
+    </item>
+    <item>
       <g:id>5491441</g:id>
       <title>RPG Maker Market Academy (112 Hrs of Learning)</title>
       <g:title>RPG Maker Market Academy (112 Hrs of Learning)</g:title>
@@ -2434,6 +2464,21 @@
       <g:brand>RPG Maker Plugins</g:brand>
       <g:product_type>tool</g:product_type>
       <g:image_link>https://img.itch.zone/aW1nLzI5OTM5ODg4LnBuZw==/315x250%23c/N77m%2Bj.png</g:image_link>
+    </item>
+    <item>
+      <g:id>5606216</g:id>
+      <title>Shooter 3D - FPS + Third-Person Shooter Engine for RPG Maker MZ &amp; MV</title>
+      <g:title>Shooter 3D - FPS + Third-Person Shooter Engine for RPG Maker MZ &amp; MV</g:title>
+      <link>https://rpg-maker-plugins.itch.io/shooter-3d-rpg-maker</link>
+      <g:link>https://rpg-maker-plugins.itch.io/shooter-3d-rpg-maker</g:link>
+      <description>Turn any RPG Maker map into a first-person or over-the-shoulder shooter with one note tag. One file, MZ + MV.</description>
+      <g:description>Turn any RPG Maker map into a first-person or over-the-shoulder shooter with one note tag. One file, MZ + MV.</g:description>
+      <g:price>4.99 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>tool</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzMzODYwNDY0LnBuZw==/315x250%23c/GWLjCc.png</g:image_link>
     </item>
     <item>
       <g:id>4814908</g:id>
