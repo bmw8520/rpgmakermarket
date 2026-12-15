@@ -4,7 +4,7 @@
     <title>RPG Maker Plugins</title>
     <link>https://rpg-maker-plugins.itch.io/</link>
     <description>Plugins, tools and asset packs for RPG Maker MZ.</description>
-    <lastBuildDate>Mon, 14 Dec 2026 17:34:43 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:46:31 GMT</lastBuildDate>
     <item>
       <g:id>5413182</g:id>
       <title>"For The Booty" - Pirate RTS MZ [Game + Source Files]</title>
@@ -88,7 +88,7 @@
       <g:link>https://rpg-maker-plugins.itch.io/godot-asset-forge</g:link>
       <description>The engine behind my Godot packs: short text specs in; Godot-ready LOW &amp; HIGH models, whole maps/playtest reports out.</description>
       <g:description>The engine behind my Godot packs: short text specs in; Godot-ready LOW &amp; HIGH models, whole maps/playtest reports out.</g:description>
-      <g:price>14.99 USD</g:price>
+      <g:price>24.99 USD</g:price>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>RPG Maker Plugins</g:brand>
@@ -109,6 +109,21 @@
       <g:brand>RPG Maker Plugins</g:brand>
       <g:product_type>assets</g:product_type>
       <g:image_link>https://img.itch.zone/aW1nLzMxNTE2MzQ4LnBuZw==/315x250%23c/MMHZ%2Fl.png</g:image_link>
+    </item>
+    <item>
+      <g:id>5626143</g:id>
+      <title>Abandoned Forge Works Pack | Godot Assets</title>
+      <g:title>Abandoned Forge Works Pack | Godot Assets</g:title>
+      <link>https://rpg-maker-plugins.itch.io/abandoned-forge-works-pack</link>
+      <g:link>https://rpg-maker-plugins.itch.io/abandoned-forge-works-pack</g:link>
+      <description>An overgrown forge and foundry in the woods whose furnaces, hammers, belts and ore tram still run on their own.</description>
+      <g:description>An overgrown forge and foundry in the woods whose furnaces, hammers, belts and ore tram still run on their own.</g:description>
+      <g:price>8.99 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>assets</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzMzOTg5NDIwLnBuZw==/315x250%23c/3%2Fj71g.png</g:image_link>
     </item>
     <item>
       <g:id>4866164</g:id>
