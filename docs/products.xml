@@ -4,7 +4,7 @@
     <title>RPG Maker Plugins</title>
     <link>https://rpg-maker-plugins.itch.io/</link>
     <description>Plugins, tools and asset packs for RPG Maker MZ.</description>
-    <lastBuildDate>Mon, 21 Dec 2026 09:02:48 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:02:51 GMT</lastBuildDate>
     <item>
       <g:id>5413182</g:id>
       <title>"For The Booty" - Pirate RTS MZ [Game + Source Files]</title>
@@ -1191,6 +1191,21 @@
       <g:image_link>https://img.itch.zone/aW1nLzI5OTQwMDI3LnBuZw==/315x250%23c/DioyMr.png</g:image_link>
     </item>
     <item>
+      <g:id>5702144</g:id>
+      <title>Frostbitten Hollow: The Last Bell</title>
+      <g:title>Frostbitten Hollow: The Last Bell</g:title>
+      <link>https://rpg-maker-plugins.itch.io/frostbitten-hollow-the-last-bell</link>
+      <g:link>https://rpg-maker-plugins.itch.io/frostbitten-hollow-the-last-bell</g:link>
+      <description>A first-person winter horror story in your browser. Light the lamps, stand still when he rings, and find out who he was. Free / pay what you want.</description>
+      <g:description>A first-person winter horror story in your browser. Light the lamps, stand still when he rings, and find out who he was. Free / pay what you want.</g:description>
+      <g:price>0.00 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>game</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzM0NDgxMTg4LnBuZw==/315x250%23c/59uYeu.png</g:image_link>
+    </item>
+    <item>
       <g:id>4819441</g:id>
       <title>Gacha System — Lottery &amp; Loot Plugin for RPG Maker MZ</title>
       <g:title>Gacha System — Lottery &amp; Loot Plugin for RPG Maker MZ</g:title>
@@ -1579,6 +1594,21 @@
       <g:brand>RPG Maker Plugins</g:brand>
       <g:product_type>assets</g:product_type>
       <g:image_link>https://img.itch.zone/aW1nLzM0MjMzMjkyLnBuZw==/315x250%23c/bzIwZY.png</g:image_link>
+    </item>
+    <item>
+      <g:id>5703957</g:id>
+      <title>Japanese Internet Cafe - Interactive Interior Pack</title>
+      <g:title>Japanese Internet Cafe - Interactive Interior Pack</g:title>
+      <link>https://rpg-maker-plugins.itch.io/net-cafe</link>
+      <g:link>https://rpg-maker-plugins.itch.io/net-cafe</g:link>
+      <description>24-hr manga/net cafe after midnight: private PC booths, drink bar, manga stacks, showers, wash machines &amp; working CPUs</description>
+      <g:description>24-hr manga/net cafe after midnight: private PC booths, drink bar, manga stacks, showers, wash machines &amp; working CPUs</g:description>
+      <g:price>4.99 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>assets</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzM0NDgyMDk1LnBuZw==/315x250%23c/P5qOng.png</g:image_link>
     </item>
     <item>
       <g:id>5256069</g:id>
