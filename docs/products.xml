@@ -4,7 +4,7 @@
     <title>RPG Maker Plugins</title>
     <link>https://rpg-maker-plugins.itch.io/</link>
     <description>Plugins, tools and asset packs for RPG Maker MZ.</description>
-    <lastBuildDate>Tue, 22 Dec 2026 09:02:51 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:51:49 GMT</lastBuildDate>
     <item>
       <g:id>5413182</g:id>
       <title>"For The Booty" - Pirate RTS MZ [Game + Source Files]</title>
@@ -1597,8 +1597,8 @@
     </item>
     <item>
       <g:id>5703957</g:id>
-      <title>Japanese Internet Cafe - Interactive Interior Pack</title>
-      <g:title>Japanese Internet Cafe - Interactive Interior Pack</g:title>
+      <title>Japanese Internet Cafe - Interactive Interior Pack | Godot Assets</title>
+      <g:title>Japanese Internet Cafe - Interactive Interior Pack | Godot Assets</g:title>
       <link>https://rpg-maker-plugins.itch.io/net-cafe</link>
       <g:link>https://rpg-maker-plugins.itch.io/net-cafe</g:link>
       <description>24-hr manga/net cafe after midnight: private PC booths, drink bar, manga stacks, showers, wash machines &amp; working CPUs</description>
@@ -2734,6 +2734,21 @@
       <g:brand>RPG Maker Plugins</g:brand>
       <g:product_type>tool</g:product_type>
       <g:image_link>https://img.itch.zone/aW1nLzI4ODI4MTEwLnBuZw==/315x250%23c/YT%2BxBs.png</g:image_link>
+    </item>
+    <item>
+      <g:id>5705579</g:id>
+      <title>Sunstone Cup - Aztec Arcade Soccer</title>
+      <g:title>Sunstone Cup - Aztec Arcade Soccer</g:title>
+      <link>https://rpg-maker-plugins.itch.io/sunstone-cup</link>
+      <g:link>https://rpg-maker-plugins.itch.io/sunstone-cup</g:link>
+      <description>Free 5-a-side arcade soccer in a sunset Aztec stadium. Eight teams, one cup, and a shot that catches fire. Free / pay what you want.</description>
+      <g:description>Free 5-a-side arcade soccer in a sunset Aztec stadium. Eight teams, one cup, and a shot that catches fire. Free / pay what you want.</g:description>
+      <g:price>0.00 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>game</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzM0NDkyNTk4LnBuZw==/315x250%23c/0zW0Y1.png</g:image_link>
     </item>
     <item>
       <g:id>5248689</g:id>
