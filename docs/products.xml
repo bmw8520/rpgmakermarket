@@ -4,7 +4,7 @@
     <title>RPG Maker Plugins</title>
     <link>https://rpg-maker-plugins.itch.io/</link>
     <description>Plugins, tools and asset packs for RPG Maker MZ.</description>
-    <lastBuildDate>Wed, 23 Dec 2026 08:51:49 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:56:36 GMT</lastBuildDate>
     <item>
       <g:id>5413182</g:id>
       <title>"For The Booty" - Pirate RTS MZ [Game + Source Files]</title>
@@ -2196,6 +2196,21 @@
       <g:image_link>https://img.itch.zone/aW1nLzMwMDMzMDk5LnBuZw==/315x250%23c/i92JYZ.png</g:image_link>
     </item>
     <item>
+      <g:id>5720445</g:id>
+      <title>Plugin Deconstructor (Share the Page Plz!)</title>
+      <g:title>Plugin Deconstructor (Share the Page Plz!)</g:title>
+      <link>https://rpg-maker-plugins.itch.io/plugin-deconstructor</link>
+      <g:link>https://rpg-maker-plugins.itch.io/plugin-deconstructor</g:link>
+      <description>Find out which plugins clash, fix them, and merge the parts you want into one file. For RPG Maker MZ, MV and Godot 4. Free / pay what you want.</description>
+      <g:description>Find out which plugins clash, fix them, and merge the parts you want into one file. For RPG Maker MZ, MV and Godot 4. Free / pay what you want.</g:description>
+      <g:price>0.00 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>tool</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzM0NTk5MDUxLnBuZw==/315x250%23c/OABkiT.png</g:image_link>
+    </item>
+    <item>
       <g:id>5148250</g:id>
       <title>Plumbing Core: Plumbing Minigames for RPG Maker MZ</title>
       <g:title>Plumbing Core: Plumbing Minigames for RPG Maker MZ</g:title>
@@ -2451,6 +2466,21 @@
       <g:image_link>https://img.itch.zone/aW1nLzMxNTU3MzM4LnBuZw==/315x250%23c/dCfdro.png</g:image_link>
     </item>
     <item>
+      <g:id>5720192</g:id>
+      <title>Rookmoor: Boil Them Alive - First-Person Castle Defense (Game + Source Files)</title>
+      <g:title>Rookmoor: Boil Them Alive - First-Person Castle Defense (Game + Source Files)</g:title>
+      <link>https://rpg-maker-plugins.itch.io/rookmoor</link>
+      <g:link>https://rpg-maker-plugins.itch.io/rookmoor</g:link>
+      <description>Defend a castle wall with bow, cannon and boiling oil. 15 waves, then endless. Free in your browser.</description>
+      <g:description>Defend a castle wall with bow, cannon and boiling oil. 15 waves, then endless. Free in your browser.</g:description>
+      <g:price>7.99 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>game</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzM0NTk5MjcxLnBuZw==/315x250%23c/Kg3ys1.png</g:image_link>
+    </item>
+    <item>
       <g:id>5607364</g:id>
       <title>RPG Battle System for GDevelop — Turn-Based &amp; ATB Extension + Template</title>
       <g:title>RPG Battle System for GDevelop — Turn-Based &amp; ATB Extension + Template</g:title>
@@ -2568,7 +2598,7 @@
       <g:condition>new</g:condition>
       <g:brand>RPG Maker Plugins</g:brand>
       <g:product_type>tool</g:product_type>
-      <g:image_link>https://img.itch.zone/aW1nLzMzODYwNDY0LnBuZw==/315x250%23c/GWLjCc.png</g:image_link>
+      <g:image_link>https://img.itch.zone/aW1nLzM0NjYzOTM0LnBuZw==/315x250%23c/YXnFQt.png</g:image_link>
     </item>
     <item>
       <g:id>4814908</g:id>
