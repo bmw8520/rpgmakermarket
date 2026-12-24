@@ -1,183 +1,173 @@
 ---
 layout: post
-title: "How to Create RPG Maker Sound Effects That Actually Play"
+title: "RPG Maker Sound Effects: Packs and Generators Compared"
 date: 2026-11-23
-description: "Create RPG Maker sound effects for MV and MZ: generate, shape, export as Ogg, drop into the SE folder and test. A clear workflow for indie devs."
-image: "https://media.babylovegrowth.ai/blog-images/organization-61610/1795228618074_Hand-drawn-sound-effect-sketches-frame-a-clear-title-space.jpeg"
-tags: ["create rpg maker sound effects"]
+description: "Compare RPG Maker sound effect options for MV and MZ: generators, Steam SFX packs and free libraries, with formats, licenses and prices to check first."
+image: "https://media.ai-fast-cdn.com/blog-images/organization-61610/1797951797281_Sound-effect-sketches-frame-the-article-title.jpeg"
+tags: ["rpg maker sound effects"]
 source: babylovegrowth
 ---
-# How to Create RPG Maker Sound Effects That Actually Play
+# RPG Maker Sound Effects: Packs and Generators Compared
 
-![Hand-drawn sound effect sketches frame a clear title space](https://media.babylovegrowth.ai/blog-images/organization-61610/1795228618074_Hand-drawn-sound-effect-sketches-frame-a-clear-title-space.jpeg)
+![Sound effect sketches frame the article title](https://media.ai-fast-cdn.com/blog-images/organization-61610/1797951797281_Sound-effect-sketches-frame-the-article-title.jpeg)
 
-The fastest way to create RPG Maker sound effects is to generate them instead of hunting for them: build the sound, export it as an Ogg file, drop it into your project's SE folder and pick it in the editor. Our sound and music generators for MV and MZ are built for exactly that loop, so you spend your time on the game and not on file hunting. This guide walks the whole route, from the sound idea to a cue firing in your battle scene.
+The best sound effect setup for an RPG Maker MV or MZ game is one that gives you a lot of variation, imports without format headaches and comes with a license you can ship. Fixed packs give you a set number of files. Generators give you new variations whenever the game needs them, which is why we build our [animal](https://rpg-maker-plugins.itch.io/wildlife-sound-generator/) and [weather and ambience](https://rpg-maker-plugins.itch.io/weather-ambience-sound-generator/) sound generators for RPG Maker. Below is how those compare with the packs you'll see on Steam, what each costs, and the file and license checks that matter before you drop anything into your project.
 
 ## TL;DR
 
-- RPG Maker MZ expects audio as Ogg Vorbis (.ogg). Copy the file into the right audio subfolder and it appears in the editor.
-- Sound effects live in `audio/se`. Music goes in `bgm`, ambient loops in `bgs`, short jingles in `me`.
-- Retro sounds come from simple waveforms: a square wave, a fast pitch change and a short decay envelope.
-- Name files clearly, test every cue in a playtest, and check the licence of anything you did not make yourself.
-- Generators give you playable custom sounds in minutes, which keeps small projects moving.
+- RPG Maker MZ plays Ogg Vorbis (.ogg) files. MV wants an .ogg plus a same-named .m4a, so check formats before you buy anything.
+- Steam packs from Komodo and Daydream Sound are cheap, themed and fixed: a pack of magic spells, creature roars or fire, with a set number of files.
+- Our generators for wildlife and for weather and ambience are built for RPG Maker and produce sounds for the situations a map needs, instead of one recorded take.
+- Read the license text of any pack before release. Sounds ripped from commercial games are not free to reuse.
+- Educators and small studios should pick a source that allows commercial and shared use up front, so one pack can serve every project.
 
 ## Table of Contents
 
-- [What RPG Maker Needs From a Sound Effect](#what-rpg-maker-needs-from-a-sound-effect)
-- [Three Ways to Make Your Own Effects](#three-ways-to-make-your-own-effects)
-- [Step by Step: From Idea to Working Cue](#step-by-step-from-idea-to-working-cue)
-- [Recipes for Common RPG Sounds](#recipes-for-common-rpg-sounds)
-- [Keep Your Sounds Organized and Legal](#keep-your-sounds-organized-and-legal)
-- [Educators and Small Studios: Consistency at Scale](#educators-and-small-studios-consistency-at-scale)
-- [Where to Get the Toolkit](#where-to-get-the-toolkit)
-- [Our Take on RPG Maker Audio](#our-take-on-rpg-maker-audio)
+- [What an RPG Maker game needs from its sound effects](#what-an-rpg-maker-game-needs-from-its-sound-effects)
+- [File formats first: what MV and MZ will actually play](#file-formats-first-what-mv-and-mz-will-actually-play)
+- [The options compared](#the-options-compared)
+- [Licensing: the check that decides whether you can ship](#licensing-the-check-that-decides-whether-you-can-ship)
+- [Importing and customizing: a quick workflow](#importing-and-customizing-a-quick-workflow)
+- [Which one should you pick?](#which-one-should-you-pick)
+- [Perspective](#perspective)
+- [Get sound into your project today](#get-sound-into-your-project-today)
 - [FAQ](#faq)
 - [Sources](#sources)
 
-## What RPG Maker Needs From a Sound Effect
+## What an RPG Maker game needs from its sound effects
 
-Before you design anything, know where the file has to end up. RPG Maker MZ's official Asset Standards page says audio should be [Ogg Vorbis (.ogg)](https://rpgmakerofficial.com/product/MZ_help-en/01_11_01.html). You copy the original file into the matching asset folder, and the editor then lets you select it. The same page notes that if LOOPSTART and LOOPLENGTH fields are embedded in the file, the sample repeats using those values. That matters for music and ambience. A one-shot effect such as a sword hit does not need loop tags.
+Sound effects in RPG Maker live in the `se` folder for short one-shots like menu clicks, hits and spell casts. Ambient loops live in `bgs`, music in `bgm` and short stingers in `me`. A typical small RPG needs a lot more than people expect: menu cursor and cancel sounds, a dozen or so combat hits, several spell families, footsteps and doors, a treasure chest, level-up and shop jingles, then monsters and weather on top of that.
 
-MZ also removed an old chore. According to the [Steam announcement for MZ](https://store.steampowered.com/news/posts/?appids=1096900&enddate=1596697204&feed=steam_community_announcements), .ogg files are supported however the project is deployed, so you no longer need both .ogg and .m4a copies. MV projects have historically asked for .ogg, with .m4a added for browser and some mobile builds. If you work in MV and plan a web release, keep an .m4a twin with the same base name.
+Two things trip up new developers. The first is repetition. Play the same sword swipe 400 times in a dungeon and players notice by the third fight. The second is format. A pack that sounds great in your audio editor can go silent in the exported game if the files aren't what the engine expects.
 
-The project's audio folder has four subfolders:
+So the comparison below uses four criteria: variety (how many distinct sounds, and can you get more), compatibility with MV and MZ, license for commercial or shared use, and price.
 
-| Folder | What goes in it | Example |
-|---|---|---|
-| `audio/se` | Sound effects | Cursor click, door, sword slash |
-| `audio/me` | Short jingles | Level-up fanfare, item get |
-| `audio/bgs` | Ambient loops | Rain, crowd, wind |
-| `audio/bgm` | Background music | Town, battle, dungeon themes |
+## File formats first: what MV and MZ will actually play
 
-Sound effects are the short, snappy ones. The built-in library for MZ is large, with hundreds of SE files, but a game with its own identity needs its own cues.
+MZ uses Ogg Vorbis (.ogg) only. MV needs an .ogg and a matching .m4a (AAC) with the same file name, because some browsers and devices can't play Ogg. The [RPG Maker Wiki's audio page](https://oasis-b.com/wiki/audio-formats) notes that missing .m4a files are a common reason sound is silent on iPhones, and it recommends normalizing tracks to a similar loudness before import rather than adjusting volume on every Play BGM command.
 
-## Three Ways to Make Your Own Effects
+In practice that means:
 
-There are three practical routes: generate, synthesize by hand, or record. Most developers mix them, and we recommend starting with generation because it removes the blank-page problem.
+1. Put each file in the right folder: `audio/se` for effects, `audio/bgs` for ambient loops.
+2. For MV, keep a pair per sound: `Sword1.ogg` and `Sword1.m4a`.
+3. Keep names identical apart from the extension and avoid odd characters, since some platforms are case-sensitive.
+4. Check loudness across the set. A thunderclap that's twice as loud as your menu click will ruin a scene faster than any bad effect.
 
-### Generate them
+A pack listing WAV only means conversion work before you can use it. A pack that already ships OGG and M4A saves you that step. For example, Daydream Sound's Fire and Flames pack is listed with OGG and M4A files, which suits MV's two-format requirement.
 
-A generator turns a few choices into a finished, playable sound. That suits hobbyists who want a result today, educators building a classroom game on a deadline, and small studios that need dozens of consistent cues. Our catalog includes sound and music generators made for RPG Maker MV and MZ, plus background music generators, so your effects and your soundtrack can come from the same toolbox. Because they are built for this engine, you stay inside the workflow you already know.
+## The options compared
 
-There is also a wider conversation about machine-assisted audio in games. If you want to see how other creators use it, browse [games made with AI-assisted audio](https://www.itch.io/games/ai-audio/) and note how they credit their sound.
+Here's how the realistic choices stack up for an RPG Maker developer. Prices for third-party packs are the figures shown on their store listings in 2026 and swing with Steam sales, so confirm the price on the store page when you buy.
 
-### Synthesize them
+| Option | What you get | Formats and fit | Price signal |
+|---|---|---|---|
+| Our sound generators (wildlife, weather and ambience) | Generated animal and weather/ambience sound for RPG Maker projects | Made for RPG Maker MV and MZ | Priced on each product page |
+| Our Lifetime Supporter Pass | Access tied to our catalog as a supporter | Same RPG Maker focus | 79.99 USD one-off |
+| Komodo, Magic Spells Sound Pack (MV) | 143 SFX, including 70 elemental spells and healing effects | Steam DLC for MV | $3.59 at a 60% discount from $8.99 on a 2026 listing |
+| Komodo, Creature Feature SFX (MV) | 235 SFX from 24 fantasy monsters, 5+ sounds each | Steam DLC for MV | $2.99 at 70% off $9.99 on a 2026 listing |
+| Daydream Sound, Fire and Flames (MV) | 102 SFX: fire ambience, coal, fireworks, wood burning, fire spells | OGG and M4A | €8.79 on Steam |
+| Daydream Sound, Retro RPG SFX Pack | 207 SFX: attacks, UI, impacts, jingles; commercial use and editing allowed | Steam DLC, listed for VX Ace | Varies by region and sale |
+| Free libraries (itch.io tags, community packs) | Anywhere from 20 to 500 sounds, often 8-bit or generic | Often WAV and OGG, license varies per pack | Free |
 
-If you want hands-on control, retro effects are the friendliest place to learn, because the building blocks are few. A square wave is the signature of 8-bit consoles. [Greg Rickaby's Web Audio guide](https://gregrickaby.com/8-bit-sound-effects-with-the-web-audio-api) explains that a square wave is a stack of odd harmonics, which the ear hears as a bright, reedy tone. [MusicRadar's 8-bit tutorial](https://www.musicradar.com/tutorials/music-production-tutorials/how-to-make-8-bit-video-game-sounds-in-your-daw-with-a-free-synth) shows a workable recipe in a music program: a zero-sustain amplitude envelope with a decay for short, fast sounds, plus a second envelope that briefly bends the pitch up an octave.
+That's a lot of choice for a game that might need 150 distinct sounds in total. The question is which route fits the job.
 
-That recipe maps neatly onto common RPG cues:
+### Our generators: when you need variety, not a fixed file list
 
-- **Menu cursor:** a very short square blip, no pitch bend.
-- **Coin or item pickup:** two quick notes, the second higher.
-- **Jump or dash:** a square tone that slides upward fast.
-- **Magic sparkle:** rapid arpeggios of a pentatonic scale, which always sound pleasant.
-- **Damage hit:** noise with a fast decay, or a low square that falls in pitch.
+Our catalog includes over 900 downloadable plugins and tools for RPG Maker MV and MZ, and the sound side of it is built around generators. [MENAGERIE](https://rpg-maker-plugins.itch.io/wildlife-sound-generator/) is an animal and wildlife sound generator. [TEMPEST](https://rpg-maker-plugins.itch.io/weather-ambience-sound-generator/) is a weather and ambience sound generator. We also have background music generators, including a [Subnautica-like ambient BGM generator for MZ](https://rpg-maker-plugins.itch.io/fathom-ambient-bgm-generator/).
 
-### Record them
+The reason to prefer a generator is the repetition problem. A forest map with a looping bird recording tells the player it's a loop. A wildlife generator gives the map something that varies with what you set up. A storm scene gets its rain, wind and thunder from a tool designed for ambience instead of three files you hope blend together.
 
-Recording your own foley gives you the most unusual sounds: a creaking drawer for a chest, snapping celery for bones, a rolled-up towel whooshing for a sword swing. Keep recordings short and trim the silence at both ends. Silence at the start of a file makes a cue feel late, and RPG Maker has no way to hide that delay for you.
+The other reason is that everything comes from one RPG Maker-focused place. Our plugins are modular, so you add a capability without writing code, and we keep updating them. A hobbyist who has never opened a script editor can still get a living soundscape into a map, and a small studio can standardize on one toolset across projects. Our resources are also whitelabel-ready for commercial use or resale, which matters when you're shipping a product and not just a hobby build.
 
-## Step by Step: From Idea to Working Cue
+Most sound libraries stop at the effect itself. Our approach is that sound belongs next to the plugins, the music generators and the minigame modules you're already using, so one download source covers a lot of the project.
 
-Here is the routine, in order. Follow it for every sound and your project stays tidy.
+![Our generators: when you need variety, not a fixed file list](https://media.ai-fast-cdn.com/blog-images/organization-61610/1797951870382_Our-generators-when-you-need-variety-not-a-fixed-file-list.jpeg)
 
-1. **Pick the moment.** List the events that need sound: menu moves, confirm and cancel, battle actions, damage, healing, doors, chests, level-ups. A short list prevents you from making fifty effects and using ten.
-2. **Decide the family sound.** Choose a style first: chiptune, orchestral, realistic. Sounds that share a style feel like one game. Mixed styles feel like a folder of random downloads.
-3. **Create the sound.** Generate it with a sound generator, synthesize it, or record it. Keep effects short, usually well under two seconds, so rapid repeats in battle do not pile up into mush.
-4. **Keep a master.** Save an uncompressed master version outside your project folder. You can always re-export from it, and it will not be shipped to players with your game.
-5. **Export as Ogg Vorbis.** For MZ that is the format the official documentation names. For MV web builds, also export an .m4a with the identical base name.
-6. **Name it for its job.** `se_sword_hit_01.ogg` beats `final_final2.ogg` by a mile. Use lowercase and avoid spaces and odd characters, so the file behaves on every platform.
-7. **Place it in `audio/se`.** Copy it into your project's folder. A community [RPG Maker Forums thread](https://forums.rpgmakerweb.com/threads/custom-sound-affects-not-appearing-in-sfx-menus.110332/) points out a common trap: files put into the program's own default data folder only apply to future projects, not the one you have open.
-8. **Assign it.** In the editor, choose the file in an event's Play SE command, in the database's sound settings, or in a plugin's parameter fields.
-9. **Playtest it.** Check volume, pitch and timing in the actual scene. Adjust the Play SE command's volume, pitch and pan before you re-edit the file. If the cue is still wrong, go back to step 3.
-10. **Test on your target platform.** A cue that plays on your desktop may behave differently in a browser or on a phone, so test on whatever you ship to.
+### Themed Steam packs: cheap, specific, finite
 
-Steps 3 and 5 are where most hobbyists lose an evening: a sound that needs design, then a file that needs converting and checking. A generator built for RPG Maker shortens both.
+If what you need is a precise set of spell or monster sounds, the Steam DLC packs are a reasonable top-up. Komodo's Magic Spells Sound Pack has 143 effects with 70 elemental spells (fire, ice, water, arcane) and healing sounds, and [ReadyGame lists it at $3.59, down from $8.99](https://readygame.com/dlc/rpg-maker-mv-magic-spells-sound-pack). The Creature Feature pack carries 235 sounds from 24 fantasy monsters, with growls, snarls and bellows, 5 or more per creature, listed at $2.99 against a $9.99 regular price.
 
-## Recipes for Common RPG Sounds
+Daydream Sound's Fire and Flames pack is narrower and pricier at €8.79 for 102 sounds, all fire-themed. The company's Retro RPG SFX Pack has 207 sounds covering attacks, interface, impacts and jingles, and its listing states commercial use with editing allowed.
 
-### Retro blips and pickups
+![Sound pack counts and listed prices compared](https://media.ai-fast-cdn.com/blog-images/organization-61610/1797951840980_Sound-pack-counts-and-listed-prices-compared.jpeg)
 
-Start with a square wave, give it a near-instant attack, no sustain and a short decay. Shift the pitch up for "good" events and down for "bad" ones. Players read pitch direction instinctively, so this one rule makes your interface feel designed. Waveforms matter too: [JamDojo's lesson on chip sounds](https://www.june.kim/jamdojo/learn/genre/demoscene/) describes the square as bright and hollow, the triangle as softer and rounder, and the sawtooth as harsh and rich. Square for blips, triangle for low thumps, sawtooth for aggressive hits.
+The trade-off is built into the format. A pack is finite. Buy 143 spell sounds and you have 143 spell sounds, so when a boss needs something nobody anticipated you're shopping again. Packs are also sold per engine version: several of the best-known ones are labeled for MV or for older engines like VX Ace, so check which version the listing targets and whether the files are OGG before you rely on them in MZ.
 
-![Waveform types matched to their sound effect uses](https://media.babylovegrowth.ai/blog-images/organization-61610/1795228648850_Waveform-types-matched-to-their-sound-effect-uses.jpeg)
+### Free libraries: fine for prototypes, read the license for releases
 
-### Explosions and impacts
+Search itch.io for free RPG Maker sound effects and you'll find 8-bit packs of 20 sounds, 40-sound MZ collections and community libraries of 500 effects. They're useful for getting a prototype to make noise. For anything you plan to publish, the license on each pack is the deciding factor, and it differs from one pack to the next: some allow commercial use, some want credit, some forbid redistribution of the files themselves.
 
-Explosions are noise, shaped over time. Matthijs Hollemans explains in [his post on filtered noise](https://audiodev.blog/explosions/) that gradually reducing the slope of a noise waveform acts like a sweep from high to low frequencies, which creates the tail of the blast. Even without the math, the idea carries over: start bright and sharp, then let the sound darken and fade. A short low thump under the noise adds weight.
+The oldest results you'll see for this keyword are lists of the sounds that shipped with RPG Maker 2000 and 2003. Treat those as reference material for what the stock engine library sounded like, not as a free-for-all library for your new game. Sounds lifted from other commercial games sit in the same bucket. [Game sound effects are generally copyrighted](https://pureaudioinsight.com/blogs/music-licensing/sound-effects-copyright-complete-creator-protection-guide) and belong to the developer or audio designer, so use ripped audio only with permission.
 
-### Magic and spells
+## Licensing: the check that decides whether you can ship
 
-Layer two ideas: a rising tone for the cast, and a fast sparkle or arpeggio for the result. Fire leans on noise, ice on high bright tones, healing on soft, rounded notes. Keep every spell in one family the same length so battles keep their rhythm.
+Before any sound goes into a game you intend to release, sell on itch.io or hand to a class, find these four answers on the pack's page or in its license file:
 
-### Ambient loops
+1. Is commercial use allowed? If you plan to charge for the game, even a dollar, the answer must be yes.
+2. May you edit the files? Layering, pitch shifting and trimming are routine, and a pack that forbids them limits you.
+3. Is credit required, and in what wording?
+4. May the files be redistributed inside your project? Shipping a game necessarily ships the audio, but handing the raw folder to other developers is a separate matter.
 
-Rain, wind and crowds belong in `bgs`, not `se`, and they need loop points so they do not click when they restart. Embedded LOOPSTART and LOOPLENGTH values, as the official documentation describes, set the repeat. Always listen to the seam in a playtest.
+Save a copy of the license text and the purchase receipt with your project files. If a distributor or a student's parent asks where a sound came from two years later, you'll have the answer in one folder.
 
-## Keep Your Sounds Organized and Legal
+Educators have a slightly different problem. A classroom game that's shared between schools, or published as a teaching resource, is effectively a distribution, so choose sound sources whose terms cover that from the start. Small studios should treat the audio license like a dependency: one source with clear commercial terms is easier to audit than twelve free packs with twelve sets of conditions.
 
-A sound-heavy project can grow past a hundred files fast. A tidy prefix scheme (`se_ui_`, `se_battle_`, `se_world_`) lets you find things months later. Keep a small text file listing each sound's source and licence.
+## Importing and customizing: a quick workflow
 
-That list matters because audio ships to players. Sounds you generate or record yourself are yours to manage. Sounds you download come with terms, and some licences restrict converting a file to another format or editing it, which can include trimming or adding loop tags. Read the terms before you modify or distribute anything. If you plan to sell your game or resell assets, our whitelabel-ready resources are made for commercial use.
+Once you've chosen a source, the routine is the same:
 
-If you want to see how creators label their asset licences, the [assets under Creative Commons Attribution-ShareAlike](https://www.itch.io/games/assets-cc4-by-sa/) listing shows examples of games that publish this information clearly.
+1. Convert to OGG (and M4A pairs for MV) with an audio editor.
+2. Normalize loudness across the pack so effects sit at a consistent level.
+3. Drop the files into `audio/se`, or `audio/bgs` for loops.
+4. Test in the exported build, not just in the editor, particularly on a phone if you're targeting mobile or web.
+5. For loops, Ogg files can carry LOOPSTART and LOOPLENGTH tags so the loop point lands cleanly, as the [RPG Maker Wiki audio page](https://oasis-b.com/wiki/audio-formats) describes.
 
-![Keep Your Sounds Organized and Legal](https://media.babylovegrowth.ai/blog-images/organization-61610/1795228671565_Keep-Your-Sounds-Organized-and-Legal.jpeg)
+With our generators the formatting work is lighter, since they're made for RPG Maker MV and MZ, but the normalization and exported-build test are still worth your ten minutes.
 
-## Educators and Small Studios: Consistency at Scale
+## Which one should you pick?
 
-If you build classroom games, sound is feedback: a correct answer chime, a gentle wrong-answer tone, a reward jingle. Keep these distinct and short, and keep them consistent from lesson to lesson. Our catalog includes historically themed and STEM educational minigames, and consistent audio cues help those minigames feel like one set.
+For a game with maps that need to feel alive (forests, caves, storms, coastlines), start with our generators. They give you variety no fixed pack can, and everything stays inside the RPG Maker toolset you're already using. Add a cheap themed Steam pack only when you want a specific family of spell or creature sounds, and check its engine version and license first. Use free libraries for placeholder audio while you build.
 
-Small studios have a different challenge: many hands, one sound. Settle the family style, the naming scheme and the folder rules in step 2 and step 6 above, and share them as a one-page standard. Everyone then exports the same way and nothing breaks on build day.
+If you're a hobbyist, the generators are the quickest way to a game that sounds finished. If you're a teacher building an interactive lesson, the simplest route is one source with clear terms that covers sound, music and minigame modules. If you run a small studio, the same logic applies at scale: fewer vendors, fewer license files to track.
 
-## Where to Get the Toolkit
+## Perspective
 
-We publish RPG Maker plugins, background music generators, sound and music generators, minigame packs and sprite and tile bundles for MV and MZ, with more than 900 downloadable plugins in the library. Plugins are modular, so you add a capability without writing code: animated travel scenes, multiplayer features, minigames. Pair a plugin that triggers cues with a generator that creates them and you have a complete audio pipeline.
-
-If you want everything we publish under one purchase, the [Lifetime Supporter Pass](https://rpg-maker-plugins.itch.io/lifetime-supporter-pass/) is a one-off $79.99. You can also browse individual products on our [RPG Maker Plugins storefront](https://rpg-maker-plugins.itch.io/).
-
-[![RPG_Maker_Market](https://media.babylovegrowth.ai/blog-images/organization-61610/1792828959492_rpg-maker-plugins.png)](https://rpg-maker-plugins.itch.io/)
-
-## Our Take on RPG Maker Audio
-
-> We build tools for people who would rather make a game than wrestle with files. Sound is where small projects often stall: the map is done, the battle system works, and then every cue is silent or borrowed.
+> We build for RPG Maker developers who want to spend their time designing games, not hunting for audio. Our catalog is over 900 downloadable plugins, from minigames to sound generators, and the point of all of them is modularity: add one capability, see it work, move on.
 >
-> Our view is simple. Custom audio should be as modular as the rest of your game. A plugin adds a feature without coding, and a generator should add a sound without a studio. That is why we offer sound and music generators for MV and MZ alongside our plugins, minigames and asset bundles, with ongoing updates and a community that shares feedback.
+> Sound is where that approach pays off fastest. A fixed pack runs out. A generator keeps giving you something that fits the map you're building, whether that's a wildlife chorus in a forest or a storm rolling over a harbor. That's why we put our effort into tools like MENAGERIE and TEMPEST instead of another folder of files.
 >
-> Build your sound family early, name your files well, and let the generators handle the repetitive part. You will have a game that sounds like yours.
+> Our resources are built for MV and MZ, updated over time and ready for commercial or whitelabel use. If you're making an RPG, you should be playing it with real sound by the end of the weekend.
 >
 > *RPG_Maker_Plugins*
 
+## Get sound into your project today
+
+Our [RPG Maker sound generators](https://rpg-maker-plugins.itch.io/) sit alongside our plugins, music generators and minigame modules, so you can build out a game's audio, features and content from one catalog. Start with [TEMPEST for weather and ambience](https://rpg-maker-plugins.itch.io/weather-ambience-sound-generator/) or [MENAGERIE for animals and wildlife](https://rpg-maker-plugins.itch.io/wildlife-sound-generator/). If you plan to pick up several tools over time, the [Lifetime Supporter Pass](https://rpg-maker-plugins.itch.io/lifetime-supporter-pass/) is 79.99 USD one-off.
+
+[![MENAGERIE — Animal & Wildlife Sound Generator](https://media.ai-fast-cdn.com/blog-images/organization-61610/1797951968486_MENAGERIE-Animal-Wildlife-Sound-Generator-and-2-more-products.jpeg)](https://rpg-maker-plugins.itch.io/wildlife-sound-generator/)
+
 ## FAQ
 
-### What file format should RPG Maker sound effects use?
+### Can I use RPG Maker sound effects in a commercial game?
 
-For MZ, use Ogg Vorbis (.ogg), the format named in the [official Asset Standards](https://rpgmakerofficial.com/product/MZ_help-en/01_11_01.html). Place sound effects in the `audio/se` folder of your project. In MV web builds, add an .m4a file with the same base name.
+It depends on the license attached to each sound, and the license is on the pack or library page you got it from. Look for explicit permission for commercial use and for editing. Sounds ripped from other games or from old engine libraries don't come with that permission.
 
-### Why does my custom sound not show up in the editor?
+### Why is my RPG Maker sound silent after export?
 
-The usual cause is the wrong folder. Make sure the file is in the `se` subfolder of the project you have open, not in a default data folder that only affects new projects. Also confirm the extension is .ogg, then reopen the selection list.
+The usual cause is formats. MZ needs .ogg files, while MV needs an .ogg plus a same-named .m4a, and [missing .m4a files are a common cause of silent audio on iPhones](https://oasis-b.com/wiki/audio-formats). Also confirm the files sit in the right `audio` subfolder and that the names match exactly.
 
-### Do sound effects need loop points?
+### Where do I put sound effects in an RPG Maker project?
 
-No. One-shot effects such as hits and clicks play once. Loop tags matter for music and ambient sounds, where embedded LOOPSTART and LOOPLENGTH values tell the engine where the sample repeats.
+Short effects go in `audio/se`. Ambient loops go in `audio/bgs`, music in `audio/bgm` and jingles in `audio/me`. After copying files in, they appear in the Database and event command pickers.
 
-### How long should a sound effect be?
+### Do sound packs made for MV work in MZ?
 
-Most interface and battle cues work best under about two seconds. Short files stack cleanly when a sound repeats quickly, and they keep your mix clear. Save longer files for jingles and ambience.
-
-### Can I use sounds I generate in a commercial game?
-
-Check the terms of the tool or pack you used, and keep a record of it with your project. If you are planning commercial use or resale, look for whitelabel-ready resources, which are made for that purpose.
+Often yes, if the files are OGG, since MZ plays Ogg Vorbis. Packs sold only as WAV need converting first, and some listings are labeled for older engines like VX Ace, so read the format list on the store page.
 
 ## Sources
 
-- [RPG Maker MZ Asset Standards](https://rpgmakerofficial.com/product/MZ_help-en/01_11_01.html)
-- [RPG Maker MZ announcement on Steam](https://store.steampowered.com/news/posts/?appids=1096900&enddate=1596697204&feed=steam_community_announcements)
-- [How to make 8-bit video game sounds in your DAW, MusicRadar](https://www.musicradar.com/tutorials/music-production-tutorials/how-to-make-8-bit-video-game-sounds-in-your-daw-with-a-free-synth)
-- [How to make 8-bit sound effects with the Web Audio API](https://gregrickaby.com/8-bit-sound-effects-with-the-web-audio-api)
-- [Explosions Through Filtered Noise](https://audiodev.blog/explosions/)
-- [Demoscene Music, JamDojo](https://www.june.kim/jamdojo/learn/genre/demoscene/)
-- [Custom sound effects not appearing in SFX menus, RPG Maker Forums](https://forums.rpgmakerweb.com/threads/custom-sound-affects-not-appearing-in-sfx-menus.110332/)
+- [Audio: formats and folders, RPG Maker Wiki](https://oasis-b.com/wiki/audio-formats)
+- [Sound Effects Copyright: Complete Creator Protection Guide](https://pureaudioinsight.com/blogs/music-licensing/sound-effects-copyright-complete-creator-protection-guide)
+- [RPG Maker MV - Magic Spells Sound Pack, ReadyGame](https://readygame.com/dlc/rpg-maker-mv-magic-spells-sound-pack)
 
 Disclaimer: This article is for informational purposes only. The author is not affiliated with the creators of RPG Maker or the plugins discussed. All plugin names, trademarks, and links belong to their respective owners. The author may include links to external projects or repositories. Readers should review each project’s license and documentation before downloading or using any plugin.
