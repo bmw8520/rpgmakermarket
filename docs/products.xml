@@ -4,7 +4,7 @@
     <title>RPG Maker Plugins</title>
     <link>https://rpg-maker-plugins.itch.io/</link>
     <description>Plugins, tools and asset packs for RPG Maker MZ.</description>
-    <lastBuildDate>Sat, 26 Dec 2026 08:44:43 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 08:56:29 GMT</lastBuildDate>
     <item>
       <g:id>5413182</g:id>
       <title>"For The Booty" - Pirate RTS MZ [Game + Source Files]</title>
@@ -19,6 +19,21 @@
       <g:brand>RPG Maker Plugins</g:brand>
       <g:product_type>game</g:product_type>
       <g:image_link>https://img.itch.zone/aW1nLzMyNjA4NzYwLnBuZw==/315x250%23c/6dTjU1.png</g:image_link>
+    </item>
+    <item>
+      <g:id>5775382</g:id>
+      <title>"My Achievements": Medals, Popups &amp; Player Goals for RPG Maker MZ/MV</title>
+      <g:title>"My Achievements": Medals, Popups &amp; Player Goals for RPG Maker MZ/MV</g:title>
+      <link>https://rpg-maker-plugins.itch.io/my-achievements</link>
+      <g:link>https://rpg-maker-plugins.itch.io/my-achievements</g:link>
+      <description>Give your players something to show for it. Medals, popups, player-made goals and a no-code editor. Free / pay what you want.</description>
+      <g:description>Give your players something to show for it. Medals, popups, player-made goals and a no-code editor. Free / pay what you want.</g:description>
+      <g:price>0.00 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>tool</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzM0OTg0MzYxLnBuZw==/315x250%23c/WNao4D.png</g:image_link>
     </item>
     <item>
       <g:id>5301875</g:id>
@@ -2256,6 +2271,21 @@
       <g:image_link>https://img.itch.zone/aW1nLzMwODE3MTc0LnBuZw==/315x250%23c/SNEhQR.png</g:image_link>
     </item>
     <item>
+      <g:id>5766319</g:id>
+      <title>Postcard Putt - 2D &amp; 3D Minigolf for RPG Maker MZ</title>
+      <g:title>Postcard Putt - 2D &amp; 3D Minigolf for RPG Maker MZ</g:title>
+      <link>https://rpg-maker-plugins.itch.io/postcard-putt</link>
+      <g:link>https://rpg-maker-plugins.itch.io/postcard-putt</g:link>
+      <description>288 holes of exotic 2D &amp; 3D minigolf for RPG Maker MZ. 16 destinations, one plugin file.</description>
+      <g:description>288 holes of exotic 2D &amp; 3D minigolf for RPG Maker MZ. 16 destinations, one plugin file.</g:description>
+      <g:price>7.99 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>tool</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzM0OTIzNDEyLnBuZw==/315x250%23c/v9wC3h.png</g:image_link>
+    </item>
+    <item>
       <g:id>5358746</g:id>
       <title>Project Doctor — Free Health Check for RPG Maker MZ</title>
       <g:title>Project Doctor — Free Health Check for RPG Maker MZ</g:title>
@@ -2916,6 +2946,21 @@
       <g:image_link>https://img.itch.zone/aW1nLzMxMjAyMzc4LnBuZw==/315x250%23cb/h7jy0i.png</g:image_link>
     </item>
     <item>
+      <g:id>5775502</g:id>
+      <title>The Whole Bestiary: 163 Rigged 3D Creatures &amp; Characters | Godot Assets</title>
+      <g:title>The Whole Bestiary: 163 Rigged 3D Creatures &amp; Characters | Godot Assets</g:title>
+      <link>https://rpg-maker-plugins.itch.io/the-whole-bestiary</link>
+      <g:link>https://rpg-maker-plugins.itch.io/the-whole-bestiary</g:link>
+      <description>163 rigged, animated and textured 3D models in GLB: dragons, orcs, undead, sharks, whales, merfolk and villagers.</description>
+      <g:description>163 rigged, animated and textured 3D models in GLB: dragons, orcs, undead, sharks, whales, merfolk and villagers.</g:description>
+      <g:price>7.99 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>assets</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzM0OTg1MDA0LnBuZw==/315x250%23c/GanAzE.png</g:image_link>
+    </item>
+    <item>
       <g:id>5664311</g:id>
       <title>Tidebound Pixel JRPG UI Kit | Godot Assets</title>
       <g:title>Tidebound Pixel JRPG UI Kit | Godot Assets</g:title>
@@ -3154,6 +3199,21 @@
       <g:brand>RPG Maker Plugins</g:brand>
       <g:product_type>tool</g:product_type>
       <g:image_link>https://img.itch.zone/aW1nLzMxNDE4NTY1LnBuZw==/315x250%23c/F7xDiL.png</g:image_link>
+    </item>
+    <item>
+      <g:id>5766199</g:id>
+      <title>VR Adapter for Godot | Meta Quest + Others</title>
+      <g:title>VR Adapter for Godot | Meta Quest + Others</g:title>
+      <link>https://rpg-maker-plugins.itch.io/vr-adapter-for-godot</link>
+      <g:link>https://rpg-maker-plugins.itch.io/vr-adapter-for-godot</g:link>
+      <description>Turn the Godot game you already have into one you play in VR, with your hands.</description>
+      <g:description>Turn the Godot game you already have into one you play in VR, with your hands.</g:description>
+      <g:price>14.99 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>tool</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzM0OTIyNzU1LnBuZw==/315x250%23c/o360Ic.png</g:image_link>
     </item>
     <item>
       <g:id>5028673</g:id>
