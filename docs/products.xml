@@ -4,7 +4,7 @@
     <title>RPG Maker Plugins</title>
     <link>https://rpg-maker-plugins.itch.io/</link>
     <description>Plugins, tools and asset packs for RPG Maker MZ.</description>
-    <lastBuildDate>Mon, 28 Dec 2026 09:54:20 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:42:07 GMT</lastBuildDate>
     <item>
       <g:id>5413182</g:id>
       <title>"For The Booty" - Pirate RTS MZ [Game + Source Files]</title>
@@ -109,6 +109,21 @@
       <g:brand>RPG Maker Plugins</g:brand>
       <g:product_type>tool</g:product_type>
       <g:image_link>https://img.itch.zone/aW1nLzMzMzcyNzI5LnBuZw==/315x250%23c/wTPmtQ.png</g:image_link>
+    </item>
+    <item>
+      <g:id>5813901</g:id>
+      <title>[Unofficial] Godot Weapon Forge Engine | Weapons, Shields &amp; Tools Engine for Godot 4.5+</title>
+      <g:title>[Unofficial] Godot Weapon Forge Engine | Weapons, Shields &amp; Tools Engine for Godot 4.5+</g:title>
+      <link>https://rpg-maker-plugins.itch.io/weapon-forge</link>
+      <g:link>https://rpg-maker-plugins.itch.io/weapon-forge</g:link>
+      <description>Build whole armories for Godot from a short spec: 241 weapon families, 32 theme kits, runtime included.</description>
+      <g:description>Build whole armories for Godot from a short spec: 241 weapon families, 32 theme kits, runtime included.</g:description>
+      <g:price>9.99 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>tool</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzM1MjQyNzY4LnBuZw==/315x250%23c/jYicys.png</g:image_link>
     </item>
     <item>
       <g:id>5255472</g:id>
@@ -244,6 +259,21 @@
       <g:brand>RPG Maker Plugins</g:brand>
       <g:product_type>tool</g:product_type>
       <g:image_link>https://img.itch.zone/aW1nLzMwMzYzNTk3LnBuZw==/315x250%23c/Q%2FbX%2BC.png</g:image_link>
+    </item>
+    <item>
+      <g:id>5802627</g:id>
+      <title>ArenaMatch: Wrestling Arena for Any Map (RPG Maker MZ)</title>
+      <g:title>ArenaMatch: Wrestling Arena for Any Map (RPG Maker MZ)</g:title>
+      <link>https://rpg-maker-plugins.itch.io/arenamatch</link>
+      <g:link>https://rpg-maker-plugins.itch.io/arenamatch</g:link>
+      <description>One plugin command turns any RPG Maker MZ map into a wrestling match: ring, crowd, entrances, pins and finishers.</description>
+      <g:description>One plugin command turns any RPG Maker MZ map into a wrestling match: ring, crowd, entrances, pins and finishers.</g:description>
+      <g:price>4.99 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>tool</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzM1MTY1NTE4LnBuZw==/315x250%23c/B6ACUm.png</g:image_link>
     </item>
     <item>
       <g:id>4897042</g:id>
@@ -1416,6 +1446,21 @@
       <g:image_link>https://img.itch.zone/aW1nLzI5MTkwNjQ3LnBuZw==/315x250%23c/41%2B9IB.png</g:image_link>
     </item>
     <item>
+      <g:id>5811507</g:id>
+      <title>Harena: Nine Bouts | Gladiator Game | Godot</title>
+      <g:title>Harena: Nine Bouts | Gladiator Game | Godot</g:title>
+      <link>https://rpg-maker-plugins.itch.io/harena-nine-bouts</link>
+      <g:link>https://rpg-maker-plugins.itch.io/harena-nine-bouts</g:link>
+      <description>Built in Totality 3 Hours (From inception to completion) - Nine days, nine bouts, one way out. Gladiator game. Free / pay what you want.</description>
+      <g:description>Built in Totality 3 Hours (From inception to completion) - Nine days, nine bouts, one way out. Gladiator game. Free / pay what you want.</g:description>
+      <g:price>0.00 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>game</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzM1MjM1OTI1LnBuZw==/315x250%23c/3LEDxo.png</g:image_link>
+    </item>
+    <item>
       <g:id>5557704</g:id>
       <title>Hearth &amp; Home - Cozy Interior MegaKit | Godot Assets</title>
       <g:title>Hearth &amp; Home - Cozy Interior MegaKit | Godot Assets</g:title>
@@ -1624,6 +1669,21 @@
       <g:brand>RPG Maker Plugins</g:brand>
       <g:product_type>assets</g:product_type>
       <g:image_link>https://img.itch.zone/aW1nLzM0MjMzMjkyLnBuZw==/315x250%23c/bzIwZY.png</g:image_link>
+    </item>
+    <item>
+      <g:id>5802533</g:id>
+      <title>Isometric Projection MZ: Turn Any Map Isometric (RPG Maker MZ)</title>
+      <g:title>Isometric Projection MZ: Turn Any Map Isometric (RPG Maker MZ)</g:title>
+      <link>https://rpg-maker-plugins.itch.io/isometric-projection-mz</link>
+      <g:link>https://rpg-maker-plugins.itch.io/isometric-projection-mz</g:link>
+      <description>Switch it on, pick a preset, and your RPG Maker MZ maps go isometric. Same events, same collision, no redrawing maps.</description>
+      <g:description>Switch it on, pick a preset, and your RPG Maker MZ maps go isometric. Same events, same collision, no redrawing maps.</g:description>
+      <g:price>7.99 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>tool</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzM1MTY0OTI3LnBuZw==/315x250%23c/pqspw8.png</g:image_link>
     </item>
     <item>
       <g:id>5703957</g:id>
@@ -2629,6 +2689,21 @@
       <g:brand>RPG Maker Plugins</g:brand>
       <g:product_type>tool</g:product_type>
       <g:image_link>https://img.itch.zone/aW1nLzMxNDcxMjE5LnBuZw==/315x250%23c/zDKrK8.png</g:image_link>
+    </item>
+    <item>
+      <g:id>5806197</g:id>
+      <title>Second Person Viewpoint — Camera Plugin for RPG Maker MZ</title>
+      <g:title>Second Person Viewpoint — Camera Plugin for RPG Maker MZ</g:title>
+      <link>https://rpg-maker-plugins.itch.io/second-person-viewpoint</link>
+      <g:link>https://rpg-maker-plugins.itch.io/second-person-viewpoint</g:link>
+      <description>Give the camera to someone else. 8 presets, 6 viewfinders, region cameras and a live tuner for RPG Maker MZ.</description>
+      <g:description>Give the camera to someone else. 8 presets, 6 viewfinders, region cameras and a live tuner for RPG Maker MZ.</g:description>
+      <g:price>4.99 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>tool</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzM1MTg4ODI1LnBuZw==/315x250%23c/xVObCo.png</g:image_link>
     </item>
     <item>
       <g:id>5001108</g:id>
