@@ -4,7 +4,7 @@
     <title>RPG Maker Plugins</title>
     <link>https://rpg-maker-plugins.itch.io/</link>
     <description>Plugins, tools and asset packs for RPG Maker MZ.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 09:42:07 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:26:30 GMT</lastBuildDate>
     <item>
       <g:id>5413182</g:id>
       <title>"For The Booty" - Pirate RTS MZ [Game + Source Files]</title>
@@ -109,6 +109,81 @@
       <g:brand>RPG Maker Plugins</g:brand>
       <g:product_type>tool</g:product_type>
       <g:image_link>https://img.itch.zone/aW1nLzMzMzcyNzI5LnBuZw==/315x250%23c/wTPmtQ.png</g:image_link>
+    </item>
+    <item>
+      <g:id>5824597</g:id>
+      <title>[Unofficial] Godot Interface Forge Engine - Complete Game Interfaces for Godot 4.5+</title>
+      <g:title>[Unofficial] Godot Interface Forge Engine - Complete Game Interfaces for Godot 4.5+</g:title>
+      <link>https://rpg-maker-plugins.itch.io/godot-interface-forge</link>
+      <g:link>https://rpg-maker-plugins.itch.io/godot-interface-forge</g:link>
+      <description>Build complete, themed game interface for Godot 4.5+ from one short spec: menus, settings, HUD, inventory, etc</description>
+      <g:description>Build complete, themed game interface for Godot 4.5+ from one short spec: menus, settings, HUD, inventory, etc</g:description>
+      <g:price>4.99 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>tool</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzM1MzEzMjQ0LnBuZw==/315x250%23c/%2FIiDmK.png</g:image_link>
+    </item>
+    <item>
+      <g:id>5820592</g:id>
+      <title>[Unofficial] Godot Loop Forge Engine - Playable Game Loops for Godot 4.5+</title>
+      <g:title>[Unofficial] Godot Loop Forge Engine - Playable Game Loops for Godot 4.5+</g:title>
+      <link>https://rpg-maker-plugins.itch.io/godot-loop-forge</link>
+      <g:link>https://rpg-maker-plugins.itch.io/godot-loop-forge</g:link>
+      <description>Build the playable loop of a Godot 4.5+ game from one short spec: 4 loops, 6 theme kits, and bots that playtest it.</description>
+      <g:description>Build the playable loop of a Godot 4.5+ game from one short spec: 4 loops, 6 theme kits, and bots that playtest it.</g:description>
+      <g:price>4.99 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>tool</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzM1Mjg2OTU2LnBuZw==/315x250%23c/JAeNXm.png</g:image_link>
+    </item>
+    <item>
+      <g:id>5820419</g:id>
+      <title>[Unofficial] Godot NPC Forge Engine | NPCs, Beasts &amp; Mobs Engine for Godot 4.5+</title>
+      <g:title>[Unofficial] Godot NPC Forge Engine | NPCs, Beasts &amp; Mobs Engine for Godot 4.5+</g:title>
+      <link>https://rpg-maker-plugins.itch.io/godot-npc-forge</link>
+      <g:link>https://rpg-maker-plugins.itch.io/godot-npc-forge</g:link>
+      <description>People and creatures for Godot 4.5+: 396 rigged creatures, written casts with dialogue, quests and memory.</description>
+      <g:description>People and creatures for Godot 4.5+: 396 rigged creatures, written casts with dialogue, quests and memory.</g:description>
+      <g:price>9.99 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>tool</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzM1Mjg1OTU4LnBuZw==/315x250%23c/5KYc9p.png</g:image_link>
+    </item>
+    <item>
+      <g:id>5824480</g:id>
+      <title>[Unofficial] Godot Sound Forge Engine | Sound Effects, Ambience and Adaptive Music for Godot 4.5+</title>
+      <g:title>[Unofficial] Godot Sound Forge Engine | Sound Effects, Ambience and Adaptive Music for Godot 4.5+</g:title>
+      <link>https://rpg-maker-plugins.itch.io/godot-sound</link>
+      <g:link>https://rpg-maker-plugins.itch.io/godot-sound</g:link>
+      <description>Build original sound effects, seamless ambience and adaptive music for Godot 4.5+ from one short spec. All synthesised.</description>
+      <g:description>Build original sound effects, seamless ambience and adaptive music for Godot 4.5+ from one short spec. All synthesised.</g:description>
+      <g:price>6.99 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>tool</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzM1MzEyNTI3LnBuZw==/315x250%23c/skxEh0.png</g:image_link>
+    </item>
+    <item>
+      <g:id>5820538</g:id>
+      <title>[Unofficial] Godot Story Forge Engine | Quests, Narratives &amp; Storyline Engine for Godot 4.5+</title>
+      <g:title>[Unofficial] Godot Story Forge Engine | Quests, Narratives &amp; Storyline Engine for Godot 4.5+</g:title>
+      <link>https://rpg-maker-plugins.itch.io/godot-story-forge</link>
+      <g:link>https://rpg-maker-plugins.itch.io/godot-story-forge</g:link>
+      <description>Whole stories for Godot 4.5+ from plain text: chapters, cutscenes, papers, clues, choices and endings.</description>
+      <g:description>Whole stories for Godot 4.5+ from plain text: chapters, cutscenes, papers, clues, choices and endings.</g:description>
+      <g:price>6.99 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>tool</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzM1Mjg2NjE3LnBuZw==/315x250%23c/gw%2BxIO.png</g:image_link>
     </item>
     <item>
       <g:id>5813901</g:id>
