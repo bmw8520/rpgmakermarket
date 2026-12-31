@@ -4,7 +4,7 @@
     <title>RPG Maker Plugins</title>
     <link>https://rpg-maker-plugins.itch.io/</link>
     <description>Plugins, tools and asset packs for RPG Maker MZ.</description>
-    <lastBuildDate>Wed, 30 Dec 2026 09:26:30 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:31:26 GMT</lastBuildDate>
     <item>
       <g:id>5413182</g:id>
       <title>"For The Booty" - Pirate RTS MZ [Game + Source Files]</title>
@@ -111,6 +111,21 @@
       <g:image_link>https://img.itch.zone/aW1nLzMzMzcyNzI5LnBuZw==/315x250%23c/wTPmtQ.png</g:image_link>
     </item>
     <item>
+      <g:id>5845547</g:id>
+      <title>[Unofficial] Godot Combat Forge Engine – 8 Combat Genres for Godot 4.5+</title>
+      <g:title>[Unofficial] Godot Combat Forge Engine – 8 Combat Genres for Godot 4.5+</g:title>
+      <link>https://rpg-maker-plugins.itch.io/godot-combat-forge</link>
+      <g:link>https://rpg-maker-plugins.itch.io/godot-combat-forge</g:link>
+      <description>One hero, eight ways to fight. Build the combat of your 3D Godot game from one short text file.</description>
+      <g:description>One hero, eight ways to fight. Build the combat of your 3D Godot game from one short text file.</g:description>
+      <g:price>9.99 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>tool</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzM1NDUwOTY1LnBuZw==/315x250%23c/QeIUBn.png</g:image_link>
+    </item>
+    <item>
       <g:id>5824597</g:id>
       <title>[Unofficial] Godot Interface Forge Engine - Complete Game Interfaces for Godot 4.5+</title>
       <g:title>[Unofficial] Godot Interface Forge Engine - Complete Game Interfaces for Godot 4.5+</g:title>
@@ -184,6 +199,21 @@
       <g:brand>RPG Maker Plugins</g:brand>
       <g:product_type>tool</g:product_type>
       <g:image_link>https://img.itch.zone/aW1nLzM1Mjg2NjE3LnBuZw==/315x250%23c/gw%2BxIO.png</g:image_link>
+    </item>
+    <item>
+      <g:id>5550967</g:id>
+      <title>[Unofficial] Godot Villain Forge Engine – Horror Villain Engine for Godot 4.5+</title>
+      <g:title>[Unofficial] Godot Villain Forge Engine – Horror Villain Engine for Godot 4.5+</g:title>
+      <link>https://rpg-maker-plugins.itch.io/villain-forge</link>
+      <g:link>https://rpg-maker-plugins.itch.io/villain-forge</g:link>
+      <description>Describe a horror villain, forge it, and watch it hunt: rigged models, slasher AI and ready-made levels for Godot 4.5+.</description>
+      <g:description>Describe a horror villain, forge it, and watch it hunt: rigged models, slasher AI and ready-made levels for Godot 4.5+.</g:description>
+      <g:price>9.99 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>tool</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzMzNTA3NjE3LnBuZw==/315x250%23c/mf1m4g.png</g:image_link>
     </item>
     <item>
       <g:id>5813901</g:id>
@@ -3319,21 +3349,6 @@
       <g:brand>RPG Maker Plugins</g:brand>
       <g:product_type>tool</g:product_type>
       <g:image_link>https://img.itch.zone/aW1nLzMwNDI2ODM0LnBuZw==/315x250%23c/h118cd.png</g:image_link>
-    </item>
-    <item>
-      <g:id>5550967</g:id>
-      <title>Villain Forge – Horror Villain Engine for Godot 4.5+</title>
-      <g:title>Villain Forge – Horror Villain Engine for Godot 4.5+</g:title>
-      <link>https://rpg-maker-plugins.itch.io/villain-forge</link>
-      <g:link>https://rpg-maker-plugins.itch.io/villain-forge</g:link>
-      <description>Describe a horror villain, forge it, and watch it hunt: rigged models, slasher AI and ready-made levels for Godot 4.5+.</description>
-      <g:description>Describe a horror villain, forge it, and watch it hunt: rigged models, slasher AI and ready-made levels for Godot 4.5+.</g:description>
-      <g:price>4.99 USD</g:price>
-      <g:availability>in stock</g:availability>
-      <g:condition>new</g:condition>
-      <g:brand>RPG Maker Plugins</g:brand>
-      <g:product_type>tool</g:product_type>
-      <g:image_link>https://img.itch.zone/aW1nLzMzNTA3NjE3LnBuZw==/315x250%23c/mf1m4g.png</g:image_link>
     </item>
     <item>
       <g:id>5240607</g:id>
