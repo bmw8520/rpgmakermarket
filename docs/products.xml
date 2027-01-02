@@ -4,7 +4,7 @@
     <title>RPG Maker Plugins</title>
     <link>https://rpg-maker-plugins.itch.io/</link>
     <description>Plugins, tools and asset packs for RPG Maker MZ.</description>
-    <lastBuildDate>Fri, 01 Jan 2027 09:52:38 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:16:14 GMT</lastBuildDate>
     <item>
       <g:id>5413182</g:id>
       <title>"For The Booty" - Pirate RTS MZ [Game + Source Files]</title>
@@ -3111,6 +3111,20 @@
       <g:image_link>https://img.itch.zone/aW1nLzI5MDc1MTk4LmpwZw==/315x250%23c/B5luLt.jpg</g:image_link>
     </item>
     <item>
+      <g:id>5879501</g:id>
+      <title>The Unpaid Dead</title>
+      <g:title>The Unpaid Dead</g:title>
+      <link>https://rpg-maker-plugins.itch.io/the-unpaid-dead</link>
+      <g:link>https://rpg-maker-plugins.itch.io/the-unpaid-dead</g:link>
+      <description>Free / pay what you want.</description>
+      <g:description>Free / pay what you want.</g:description>
+      <g:price>0.00 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>game</g:product_type>
+    </item>
+    <item>
       <g:id>5207816</g:id>
       <title>The Whitelabel Money Guide — From $29.99 to Paid Work</title>
       <g:title>The Whitelabel Money Guide — From $29.99 to Paid Work</g:title>
@@ -3364,6 +3378,21 @@
       <g:brand>RPG Maker Plugins</g:brand>
       <g:product_type>tool</g:product_type>
       <g:image_link>https://img.itch.zone/aW1nLzMxNDE4NTY1LnBuZw==/315x250%23c/F7xDiL.png</g:image_link>
+    </item>
+    <item>
+      <g:id>5886483</g:id>
+      <title>VN Engine - Visual Novel Maker for RPG Maker MZ &amp; MV</title>
+      <g:title>VN Engine - Visual Novel Maker for RPG Maker MZ &amp; MV</g:title>
+      <link>https://rpg-maker-plugins.itch.io/vn-engine</link>
+      <g:link>https://rpg-maker-plugins.itch.io/vn-engine</g:link>
+      <description>Build visual novels in RPG Maker with plain text or drag-and-drop cards. No code needed.</description>
+      <g:description>Build visual novels in RPG Maker with plain text or drag-and-drop cards. No code needed.</g:description>
+      <g:price>6.99 USD</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>RPG Maker Plugins</g:brand>
+      <g:product_type>tool</g:product_type>
+      <g:image_link>https://img.itch.zone/aW1nLzM1NzMzMjA1LnBuZw==/315x250%23c/j5YCLe.png</g:image_link>
     </item>
     <item>
       <g:id>5766199</g:id>
